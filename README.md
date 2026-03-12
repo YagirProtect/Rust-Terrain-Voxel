@@ -12,6 +12,12 @@ Inspired by: [s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace)
 
 ---
 
+## Screenshot
+
+![Terrain Renderer Screenshot](./screenshot.png)
+
+---
+
 ## Features
 
 - Heightmap + colormap terrain rendering
@@ -43,6 +49,14 @@ cargo build
 ```
 
 After build, runtime assets are available near the binary in `target/debug/src/...` (copied automatically by `build.rs`).
+
+Performance note: non-`--release` builds can be significantly slower, because rendering is CPU-bound.
+
+For better FPS, use:
+
+```bash
+cargo run --release
+```
 
 ---
 
