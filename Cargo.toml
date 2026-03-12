@@ -1,0 +1,9 @@
+[package]
+name = "TERRAIN-RENDERER"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.10"
+minifb = "0.28.0"
+lerp = "0.5.0"
